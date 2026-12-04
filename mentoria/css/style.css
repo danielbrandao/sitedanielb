@@ -487,6 +487,25 @@ a {
     grid-template-columns: 1fr;
   }
 
+  .nav-links,
+  .nav-shell .nav-cta {
+    display: none;
+  }
+
+  .navbar {
+    padding: 0.5rem 0;
+  }
+
+  .nav-shell {
+    border-radius: 24px;
+    padding: 0.45rem 1rem;
+  }
+
+  .brand img {
+    width: 48px;
+    height: 48px;
+  }
+
   .challenge-grid,
   .method-grid,
   .benefits-grid,
@@ -505,15 +524,6 @@ a {
 }
 
 @media (max-width: 720px) {
-  .nav-links,
-  .nav-cta {
-    display: none;
-  }
-
-  .nav-shell {
-    border-radius: 24px;
-  }
-
   .challenge-grid,
   .method-grid,
   .benefits-grid,
