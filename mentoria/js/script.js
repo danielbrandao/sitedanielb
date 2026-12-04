@@ -33,3 +33,27 @@ if (whatsappButton) {
     setTimeout(() => whatsappButton.classList.remove('is-active'), 240);
   });
 }
+
+const diagnosticModal = document.querySelector('#diagnostic-modal');
+
+if (diagnosticModal instanceof HTMLDialogElement) {
+  const closeDiagnosticModal = diagnosticModal.querySelector('[data-diagnostic-modal-close]');
+  let lastDiagnosticTrigger = null;
+
+  document.querySelectorAll('[data-diagnostic-modal]').forEach((trigger) => {
+    trigger.addEventListener('click', (event) => {
+      event.preventDefault();
+      lastDiagnosticTrigger = trigger;
+
+      diagnosticModal.showModal();
+    });
+  });
+
+  closeDiagnosticModal.addEventListener('click', () => diagnosticModal.close());
+  diagnosticModal.addEventListener('click', (event) => {
+    if (event.target === diagnosticModal) {
+      diagnosticModal.close();
+    }
+  });
+  diagnosticModal.addEventListener('close', () => lastDiagnosticTrigger?.focus());
+}

@@ -1,352 +1,429 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Programa de Aceleração de Carreira para profissionais de tecnologia com diagnóstico gratuito, método estruturado e acompanhamento estratégico."
+    />
+    <title>Mentoria DEV+ | Programa de Aceleração de Carreira</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="preconnect" href="https://app.superdados.dev.br" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Programa de Aceleração de Carreira DEV+ | Daniel Brandão</title>
-    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet" href="../mentoria/css/landing.css">
-</head>
-
-<body>
-
-    <header>
-        <div class="container">
-            <div class="logo">
-                <a href="#programa">Mentoria<span>DEV+</a></span>
-            </div>
-            <nav>
-                <ul>
-                    <li><a href="#pilares">O Programa</a></li>
-                    <li><a href="#timeline">A Jornada</a></li>
-                    <li><a href="#mentor">O Mentor</a></li>
-                    <li><a href="#faq">Dúvidas</a></li>
-                </ul>
-            </nav>
-            <a href="http://wa.me/5583996866757/?phone=5583996866757&text=Olá%21+Gostaria+de+falar+sobre+a+mentoria+de+Carreira+DEV+."
-                class="btn-nav" target="_blank">Falar com o Mentor</a>
+    <nav class="navbar" aria-label="Navegação principal">
+      <div class="container nav-shell">
+        <a class="brand" href="#top" aria-label="Mentoria DEV+"><span>MENTORIA </span><img src="img/logo dev + transparente.png" alt="" /></a>
+        <div class="nav-links">
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#metodo">Método</a>
+          <a href="#resultados">Resultados</a>
+          <a href="#entregas">Entregas</a>
+          <a href="#sobre">Sobre</a>
         </div>
-    </header>
+        <a class="button button-ghost nav-cta" href="https://wa.me/5511999999999?text=Oi%20Daniel,%20vim%20do%20site%20e%20quero%20falar%20sobre%20o%20Diagn%C3%B3stico%20de%20Carreira%20Gratuito" target="_blank" rel="noopener">Falar com Daniel</a>
+      </div>
+    </nav>
 
-    <section class="hero" id="programa">
-        <div class="container">
-            <div class="grid-hero">
-                <div class="hero-content">
-                    <span class="tag-lux">MENTORIA ESTRATÉGICA DE CARREIRA TECH</span>
-                    <h1>Pare de seguir caminhos aleatórios. Construa uma carreira em tecnologia com
-                        <span>ESTRATÉGIA</span>.
-                    </h1>
-                    <p class="subtitulo">Descubra exatamente o
-                        que está <b>travando sua evolução profissional</b> e <span class="tag-lux2">receba um plano
-                            prático</span> para
-                        alcançar o
-                        salário e a senioridade que você busca.</p>
-
-                    <a href="#cta-final" class="btn-premium-cta">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path
-                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-                            </path>
-                        </svg>
-                        Fazer meu Diagnóstico Gratuito
-                    </a>
-                </div>
-
-                <div class="hero-art-container">
-                    <div class="hero-lux-card">
-                        <span class="hero-image-bg" aria-label="Daniel Brandão em ambiente profissional"></span>
-                        <div class="badge-floating badge-1">
-                            <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                <circle cx="11" cy="11" r="6" fill="none" stroke="currentColor" stroke-width="1.6"
-                                    stroke-linecap="round" stroke-linejoin="round"></circle>
-                                <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="1.6"
-                                    stroke-linecap="round" stroke-linejoin="round"></line>
-                            </svg>
-                            <span class="badge-text">Diagnóstico Personalizado</span>
-                        </div>
-                        <div class="badge-floating badge-2">
-                            <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                <path
-                                    d="M9 21c0 .55.45 1 1 1h4c.55 0 1-.45 1-1v-1H9v1zm3-19C8.14 2 5 5.14 5 9c0 2.38 1.19 4.47 3 5.74V17c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2.26c1.81-1.27 3-3.36 3-5.74 0-3.86-3.14-7-7-7zm2.22 11.23l-.22.15V16h-4v-2.62l-.22-.15C8.4 12.31 7 10.74 7 9c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.74-1.4 3.31-2.78 4.23z">
-                                </path>
-                            </svg>
-                            <span class="badge-text">Plano Estratégico</span>
-                        </div>
-                    </div>
-                </div>
+    <main id="conteudo">
+      <header class="hero section" id="top">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Programa de aceleração de carreira</p>
+            <h1>Eleve sua carreira para o <span class="highlight">Próximo Nível.</span></h1>
+            <p class="hero-text">Domine além de habilidades técnicas e estratégicas necessárias para se destacar no mercado. Orientação direta, código limpo e foco em resultados reais.</p>
+            <div class="hero-actions">
+              <a class="button button-primary2" href="#como-funciona" rel="noopener">Sobre o Diagnóstico Gratuito</a>
+              <a class="button button-secondary" href="#metodo">Conhecer o Método</a>
             </div>
+            <ul class="pill-list" aria-label="Áreas de atuação">
+              <li>Dev</li>
+              <li>Dados</li>
+              <li>IA</li>
+              <li>Mobile</li>
+              <li>Cloud</li>
+              <li>Cyber</li>
+              <li>Lead</li>
+
+            </ul>
+          </div>
+
+          <div class="hero-media reveal">
+            <div class="hero-visual">
+              <div class="orb orb-one"></div>
+              <div class="orb orb-two"></div>
+              <img src="img/Daniel office.png" alt="Daniel Brandão em ambiente profissional" />
+              <div class="floating-card">20+ anos de mercado</div>
+            </div>
+          </div>
         </div>
-    </section>
+      </header>
 
-    <section class="stats-bar">
+      <section class="section section-alt" id="desafios">
         <div class="container">
-            <div class="grid-stats">
-                <div class="stat-item">
-                    <h2>+8000</h2>
-                    <p>Alunos capacitados</p>
-                </div>
-                <div class="stat-item">
-                    <h2>100%</h2>
-                    <p>Foco Prático e Direto</p>
-                </div>
-                <div class="stat-item">
-                    <h2>+100h</h2>
-                    <p>De Mentoria Aplicada</p>
-                </div>
-                <div class="stat-item">
-                    <h2>Exclusivo</h2>
-                    <p>Diagnóstico Personalizado</p>
-                </div>
-            </div>
+          <div class="section-heading reveal">
+            <p class="eyebrow">Desafios comuns</p>
+            <h2>Você se identifica com algum destes desafios?</h2>
+          </div>
+          <div class="card-grid challenge-grid">
+            <article class="card reveal">
+              <h3>Currículo não gera entrevistas</h3>
+              <p>Seu perfil não está sendo percebido como relevante para as oportunidades que você quer.</p>
+            </article>
+            <article class="card reveal">
+              <h3>LinkedIn parado</h3>
+              <p>Seu posicionamento não comunica autoridade e as oportunidades acabam não surgindo.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Não sabe qual área seguir</h3>
+              <p>O mercado é amplo, mas a direção certa exige clareza e estratégia.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Portfólio fraco</h3>
+              <p>Seu trabalho não está traduzido em prova de valor para recrutadores e clientes.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Estuda muito e evolui pouco</h3>
+              <p>Há esforço, mas falta estrutura para transformar conhecimento em resultados.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Recebe “não” sem entender o motivo</h3>
+              <p>As respostas não chegam com clareza, e isso enfraquece sua confiança e velocidade.</p>
+            </article>
+          </div>
+          <p class="section-quote reveal">Provavelmente o problema não é falta de esforço. É falta de direção.</p>
         </div>
-    </section>
+      </section>
 
-    <section class="pilares-v2" id="pilares">
+      <section class="section" id="como-funciona">
         <div class="container">
-            <div class="section-title-lux">
-                <h2>Os Pilares do Método <b>M.E.T.A.</b></h2>
-                <p>Uma metodologia refinada estruturada para gerar impacto imediato no seu posicionamento profissional.
-                </p>
+          <div class="section-heading reveal">
+            <p class="eyebrow">Diagnóstico gratuito</p>
+            <h2>Como funciona o <span class="highlight">Diagnóstico Gratuito</span></h2>
+          </div>
+          <div class="timeline reveal" aria-label="Fluxo do diagnóstico gratuito">
+            <div class="timeline-row">
+              <div class="timeline-step">
+                <span class="timeline-number">1</span>
+                <h3>Questionário estratégico</h3>
+                <p>Form online onde mapeamos seu momento, competências e oportunidades.</p>
+              </div>
+              <div class="timeline-arrow timeline-arrow-horizontal" aria-hidden="true">→</div>
+              <div class="timeline-step">
+                <span class="timeline-number">2</span>
+                <h3>Conversa rápida no WhatsApp</h3>
+                <p>Analisamos seu Score e nível de maturidade obtida no form. para entender melhor seu momento.</p>
+              </div>
             </div>
 
-            <div class="grid-glass">
-                <div class="glass-card">
-                    <div class="icon-wrap" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                            <circle cx="11" cy="11" r="6"></circle>
-                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                        </svg>
-                    </div>
-                    <h3>Mentalidade Profissional</h3>
-                    <p>Diagnóstico Cirúrgico onde avaliamos friamente sua postura de mercado, LinkedIn e currículo para
-                        encontrar vulnerabilidades
-                        na sua imagem profissional.</p>
-                </div>
-                <div class="glass-card">
-                    <div class="icon-wrap" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                            <circle cx="12" cy="12" r="7"></circle>
-                            <circle cx="12" cy="12" r="4"></circle>
-                            <circle cx="12" cy="12" r="1.5"></circle>
-                            <line x1="12" y1="2" x2="12" y2="5"></line>
-                            <line x1="12" y1="19" x2="12" y2="22"></line>
-                            <line x1="2" y1="12" x2="5" y2="12"></line>
-                            <line x1="19" y1="12" x2="22" y2="12"></line>
-                        </svg>
-                    </div>
-                    <h3>Estratégia de Carreira</h3>
-                    <p>Plano Estratégico e PDI para te preparar Aprenda a se portar, falar e liderar como um
-                        profissional sênior ou especialista altamente
-                        desejado por grandes marcas.</p>
-                </div>
-                <div class="glass-card">
-                    <div class="icon-wrap" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                            <polyline points="3 17 9 11 13 15 21 7"></polyline>
-                            <polyline points="14 7 21 7 21 14"></polyline>
-                        </svg>
-                    </div>
-                    <h3>Aceleração Real</h3>
-                    <p>Planos estratégicos sob medida para você aplicar em projetos reais e simulados, indicação para
-                        projetos como freelancer e processos seletivos.
-                    </p>
-                </div>
+            <div class="timeline-arrow timeline-arrow-vertical" aria-hidden="true">↓</div>
+
+            <div class="timeline-row">
+              <div class="timeline-step">
+                <span class="timeline-number">3</span>
+                <h3>Análise completa do perfil</h3>
+                <p>Identificamos os gaps técnicos, comportamentais e de posicionamento. Caso faça sentido para nós dois, marcamos uma chamada 1:1.</p>
+              </div>
+              <div class="timeline-arrow timeline-arrow-horizontal" aria-hidden="true">→</div>
+              <div class="timeline-step">
+                <span class="timeline-number">4</span>
+                <h3>Plano inicial de ação</h3>
+                <p>Numa call comigo no Google Meet fazemos uma conversa 1:1 de 30 minutos para você receber uma direção concreta para o próximo passo.</p>
+              </div>
             </div>
+
+            <div class="timeline-arrow timeline-arrow-vertical" aria-hidden="true">↓</div>
+
+            <div class="timeline-step timeline-step-final">
+              <span class="timeline-number">5</span>
+              <h3>Apresentação e convite para o Programa</h3>
+              <p>Se houver alinhamento, damos sequência para a aceleração, realizando sua matrícula e onboading na Mentoria.</p>
+            </div>
+          </div>
+          <div class="diagnostic-cta reveal">
+            <a class="button button-primary" href="https://app.superdados.dev.br/diagnostico/dUifmRpFEEhisHElbft1b21jNS83" target="_blank" rel="noopener" data-diagnostic-modal>Quero realizar o Diagnóstico Gratuito</a>
+          </div>
         </div>
-    </section>
+      </section>
 
-    <section class="timeline-section" id="timeline">
+      <section class="section section-alt" id="metodo">
         <div class="container">
-            <div class="section-title-lux">
-                <h2>Sua Jornada de Aceleração</h2>
-                <p>Passo a passo estratégico projetado para o seu amadurecimento profissional em tecnologia.</p>
-            </div>
-
-            <div class="timeline-container">
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h4>Fase 01</h4>
-                        <h3>Diagnóstico Inicial</h3>
-                        <p>Alinhamento individual e mapeamento completo do cenário para travar gargalos imediatos na sua
-                            carreira.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h4>Fase 02</h4>
-                        <h3>Sessão Estratégica</h3>
-                        <p>Focada na Reformulação da sua narrativa de mercado, LinkedIn de alto impacto e preparação
-                            para
-                            processos seletivos.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h4>Fase 03</h4>
-                        <h3>Onboarding no Programa</h3>
-                        <p>Apresentação do Plano de Ação e - caso faça sentido - encaminhamento para o <b>Programa de
-                                Aceleração de Carreira DEV+</b>.</p>
-                    </div>
-                </div>
-            </div>
+          <div class="section-heading reveal">
+            <p class="eyebrow">Método M.E.T.A.</p>
+            <h2>Baseado em 4 pilares, a metodologia <span class="highlight">acelera carreiras</span> em tecnologia de forma estruturada.</h2>
+            <!--p>O M.E.T.A. conecta clareza de posicionamento, estratégia de evolução e execução prática para gerar oportunidades reais.</p-->
+          </div>
+          <div class="method-grid">
+            <article class="method-card reveal">
+              <div class="method-icon">M</div>
+              <h3>Mentalidade</h3>
+              <p>Identificamos seu momento atual, seus objetivos e os gaps técnicos e comportamentais que precisam ser desenvolvidos.</p>
+              <ul>
+                <li>Diagnóstico</li>
+                <li>Mapeamento de competências</li>
+                <li>Objetivos</li>
+                <li>Plano inicial</li>
+              </ul>
+            </article>
+            <article class="method-card reveal">
+              <div class="method-icon">E</div>
+              <h3>Estratégia</h3>
+              <p>Construímos um roadmap personalizado e um Plano de Desenvolvimento Individual para acelerar sua evolução.</p>
+              <ul>
+                <li>Roadmap</li>
+                <li>PDI</li>
+                <li>Planejamento</li>
+                <li>Prioridades</li>
+              </ul>
+            </article>
+            <article class="method-card reveal">
+              <div class="method-icon">T</div>
+              <h3>Talento</h3>
+              <p>Lapidamos aquilo que o mercado realmente valoriza para fortalecer sua presença profissional.</p>
+              <ul>
+                <li>Currículo</li>
+                <li>LinkedIn</li>
+                <li>GitHub</li>
+                <li>Portfólio</li>
+                <li>Entrevistas</li>
+                <li>Marca profissional</li>
+              </ul>
+            </article>
+            <article class="method-card reveal">
+              <div class="method-icon">A</div>
+              <h3>Aceleração</h3>
+              <p>Transformamos preparação em oportunidades reais e experiência prática em posicionamento comercial.</p>
+              <ul>
+                <li>Projetos aplicados</li>
+                <li>Projetos reais</li>
+                <li>Networking</li>
+                <li>Encaminhamento para entrevistas</li>
+                <li>Clientes</li>
+                <li>Experiência prática</li>
+              </ul>
+            </article>
+          </div>
         </div>
-    </section>
+      </section>
 
-    <section class="mentor-v2" id="mentor">
+      <section class="section" id="resultados">
         <div class="container">
-            <div class="mentor-grid">
-                <div class="mentor-frame">
-                    <div class="mentor-placeholder">
-                        <img src="../mentoria/img/Daniel office.png" alt="Daniel Brandão em ambiente profissional"
-                            style="width:100%; height:100%; object-fit:cover; border-radius:20px;">
-                    </div>
-                    <div class="profile-socials">
-                        <a href="https://www.linkedin.com/in/profdanielbrandao" target="_blank"
-                            rel="noreferrer noopener">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path
-                                    d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 8.7h5v15.3H0V8.7zm7.5 0h4.7v2.1h.1c.7-1.3 2.4-2.7 4.9-2.7 5.3 0 6.2 3.5 6.2 8.1V24h-5V15.9c0-1.9 0-4.3-2.6-4.3-2.6 0-3 2-3 4.2V24h-5V8.7z" />
-                            </svg>
-                            LinkedIn
-                        </a>
-                        <a href="https://www.instagram.com/profdanielbrandao" target="_blank" rel="noreferrer noopener">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path
-                                    d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.5.6.3 1.1.6 1.6 1.1.5.5.8 1 1.1 1.6.3.4.5 1.1.5 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.5 2.3-.3.6-.6 1.1-1.1 1.6-.5.5-1 0-1.6 1.1-.4.3-1.1.5-2.3.5-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.5-.6-.3-1.1-.6-1.6-1.1-.5-.5-.8-1-1.1-1.6-.3-.4-.5-1.1-.5-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.5-2.3.3-.6.6-1.1 1.1-1.6.5-.5 1-.8 1.6-1.1.4-.3 1.1-.5 2.3-.5C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1 .1-1.6.2-2 .4-.5.2-.9.5-1.3.9-.4.4-.7.8-.9 1.3-.2.4-.3 1-.4 2-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1 .2 1.6.4 2 .2.5.5.9.9 1.3.4.4.8.7 1.3.9.4.2 1 .3 2 .4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1-.1 1.6-.2 2-.4.5-.2.9-.5 1.3-.9.4-.4.7-.8.9-1.3.2-.4.3-1 .4-2 .1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1-.2-1.6-.4-2-.2-.5-.5-.9-.9-1.3-.4-.4-.8-.7-1.3-.9-.4-.2-1-.3-2-.4-1.2-.1-1.6-.1-4.7-.1zM12 6.4c2.7 0 4.7 2 4.7 4.7S14.7 15.8 12 15.8 7.3 13.8 7.3 11.1 9.3 6.4 12 6.4zm0 1.8c-1.6 0-2.9 1.3-2.9 2.9S10.4 14 12 14s2.9-1.3 2.9-2.9S13.6 8.2 12 8.2zm4.9-2.5c0 .6-.5 1.1-1.1 1.1-.6 0-1.1-.5-1.1-1.1s.5-1.1 1.1-1.1c.6 0 1.1.5 1.1 1.1z" />
-                            </svg>
-                            Instagram
-                        </a>
-                        <a href="https://github.com/danielbrandao" target="_blank" rel="noreferrer noopener">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path
-                                    d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.78 8.21 11.36.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.1-.75.08-.74.08-.74 1.22.09 1.86 1.25 1.86 1.25 1.08 1.86 2.84 1.32 3.53 1.01.11-.79.42-1.32.76-1.62-2.67-.3-5.47-1.33-5.47-5.92 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23.96-.27 1.98-.4 3-.4 1.02 0 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.65.24 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.6-2.8 5.61-5.47 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.88-.01 3.27 0 .32.22.7.82.58C20.56 21.78 24 17.3 24 12c0-6.63-5.37-12-12-12z" />
-                            </svg>
-                            GitHub
-                        </a>
-                    </div>
-                </div>
-                <div class="mentor-info">
-                    <span class="tag-lux" style="margin-bottom:16px;">O Mentor</span>
-                    <h2>[Daniel Brandão]</h2>
-                    <h3>Especialista em Dados, Dev & Carreira em Tech</h3>
-                    <p>Com 20+ anos de vivência na área tech, vasta experiência no ecossistema de TI como Dev Full
-                        Stack, Analista de Dados e BI, venho desenvolvendo abordagens
-                        para fazer desenvolvedores, analistas de dados e profissionais tech, de iniciantes a
-                        Plenos/Seniores,
-                        <param name="" value=""> se tornarem prontos para disputadar pelas melhores colocações na área
-                        tech.
-                    </p>
-                    <p>Com experiência por empresas como <strong>Ford</strong>, <strong>Porto Seguro</strong>,
-                        <strong>CODATA</strong>,<strong>Conquer</strong>, <strong>SulAmérica</strong> e
-                        <strong>Ambev</strong>, meu foco não está no código puramente, mas na arquitetura de soluções e
-                        no
-                        posicionamento de autoridade profissional necessário para alcançar uma melhor posição no
-                        mercado.
-                    </p>
-                    <p>Meu foco nesse programa é te ajudar a identificar e explorar oportunidades de crescimento
-                        profissional de forma estratégica.</p>
-                </div>
+          <div class="section-heading reveal">
+            <p class="eyebrow">Antes x Depois</p>
+            <h2>Da incerteza para um plano de evolução com direção.</h2>
+          </div>
+          <div class="comparison reveal">
+            <div class="comparison-column before">
+              <h3>Antes</h3>
+              <ul>
+                <li>Sem direção</li>
+                <li>Cursos aleatórios</li>
+                <li>Currículo fraco</li>
+                <li>LinkedIn parado</li>
+                <li>Sem experiência</li>
+                <li>Insegurança</li>
+              </ul>
             </div>
+            <div class="comparison-column after">
+              <h3>Depois</h3>
+              <ul>
+                <li>Roadmap claro</li>
+                <li>Plano estruturado</li>
+                <li>Currículo estratégico</li>
+                <li>LinkedIn otimizado</li>
+                <li>Projetos relevantes</li>
+                <li>Confiança para entrevistas</li>
+              </ul>
+            </div>
+          </div>
         </div>
-    </section>
+      </section>
 
-    <section class="faq-v2" id="faq">
+      <section class="section section-alt" id="entregas">
         <div class="container">
-            <div class="section-title-lux">
-                <h2>Dúvidas Frequentes</h2>
-            </div>
-
-            <div class="faq-wrapper">
-                <details class="faq-item">
-                    <summary class="faq-trigger">Como o diagnóstico vai me ajudar no curto prazo?</summary>
-                    <div class="faq-content">
-                        Logo na primeira sessão, identificamos os erros sutis que desclassificam você em triagens de
-                        grandes empresas desde o currículo ou travam suas chances de promoção interna.
-                    </div>
-                </details>
-
-                <details class="faq-item">
-                    <summary class="faq-trigger">Preciso pagar algo para fazer o diagnóstico?</summary>
-                    <div class="faq-content">
-                        <strong>NADA!</strong> A conversa inicial via WhatsApp serve para validar seu atual momento de
-                        carreira. Caso seu
-                        perfil seja selecionado, agendamos o diagnóstico estratégico individual.
-                    </div>
-                </details>
-
-                <details class="faq-item">
-                    <summary class="faq-trigger">Qual o formato da mentoria completa?</summary>
-                    <div class="faq-content">
-                        A aceleração ocorre através de encontros focados e consultivos, acompanhamento estratégico
-                        personalizado e feedbacks em tempo real de cenários corporativos reais. <br>Um acompanhamento
-                        que você não vê igual no mercado, com foco em resultados práticos e aplicáveis.
-                    </div>
-                </details>
-                <details class="faq-item">
-                    <summary class="faq-trigger">O que preciso fazer para realizar o Diagnóstico e como ele funciona?
-                    </summary>
-                    <div class="faq-content">
-                        Basta clicar no botão aqui abaixo e responder ao Diagnóstico de Carreira. Ao responder, você
-                        será direcionado a falar comigo no WhatsApp e ali a gente vai avançar no seu diagnóstico de
-                        maneira personalizda.
-                    </div>
-                </details>
-            </div>
+          <div class="section-heading reveal">
+            <p class="eyebrow">Durante o programa</p>
+            <h2>O que você recebe durante o Programa</h2>
+          </div>
+          <div class="card-grid benefits-grid">
+            <article class="benefit-card reveal">
+              <h3>Diagnóstico</h3>
+              <p>Levantamento preciso do seu estágio e das oportunidades de evolução.</p>
+            </article>
+            <article class="benefit-card reveal">
+              <h3>Plano Individual</h3>
+              <p>Estratégia sob medida para maximizar seu crescimento em tempo hábil.</p>
+            </article>
+            <article class="benefit-card reveal">
+              <h3>Encontros ao vivo</h3>
+              <p>Orientação prática, feedback e acompanhamento contínuo.</p>
+            </article>
+            <article class="benefit-card reveal">
+              <h3>Comunidade</h3>
+              <p>Grupo VIP no WhatsApp para aprendizado e networking contínuo.</p>
+            </article>
+            <article class="benefit-card reveal">
+              <h3>Projetos</h3>
+              <p>Experiência aplicada para transformar preparação em valor real.</p>
+            </article>
+            <article class="benefit-card reveal">
+              <h3>IA aplicada</h3>
+              <p>Uso estratégico de ferramentas modernas para acelerar seu desenvolvimento.</p>
+            </article>
+            <article class="benefit-card reveal">
+              <h3>Networking</h3>
+              <p>Conexões com oportunidades e visibilidade real no mercado.</p>
+            </article>
+            <article class="benefit-card reveal">
+              <h3>Feedbacks</h3>
+              <p>Ajustes constantes para seu posicionamento, portfolio e performance profissional.</p>
+            </article>
+            <article class="benefit-card reveal">
+              <h3>Revisão de currículo</h3>
+              <p>Posicionamento claro antes de envios para processos seletivos.</p>
+            </article>
+            <article class="benefit-card reveal">
+              <h3>Treinamento para entrevistas</h3>
+              <p>Preparação prévia e tira-dúvidas para chegar na entrevista com confiança.</p>
+            </article>
+            <article class="benefit-card reveal">
+              <h3>Materiais exclusivos</h3>
+              <p>Frameworks, templates e materiais que aceleram a execução.</p>
+            </article>
+            <article class="benefit-card reveal">
+              <h3>Vivência em projetos</h3>
+              <p>Oportunidade de praticar em projetos Simulados e até atendimento de clientes reais.</p>
+            </article>
+          </div>
         </div>
-    </section>
+      </section>
 
-    <section class="cta-final-v2" id="cta-final">
+      <section class="section" id="depoimentos">
         <div class="container">
-            <h2>Não terceirize o futuro da sua carreira.</h2>
-            <p>Garanta hoje sua sessão estratégica individual diretamente no meu canal de atendimento privado.</p>
-            <a href="http://app.superdados.dev.br/diagnostico/dUifmRpFEEhisHElbft1b21jNS83" target="_blank"
-                class="btn-premium-cta">
-                Iniciar Meu Diagnóstico
-            </a>
+          <div class="section-heading reveal">
+            <p class="eyebrow">Resultados</p>
+            <h2>Profissionais que passaram por uma reorientação real.</h2>
+          </div>
+          <div class="testimonial-grid">
+            <article class="testimonial-card reveal">
+              <div class="testimonial-avatar">AL</div>
+              <h3>Adriana B.</h3>
+              <p class="testimonial-role">Dev Flutter | Dev Full Stack</p>
+              <p>“Tem sido maravilhoso participar de sua mentoria, cada reunião tem um ensinamento valioso.”</p>
+            </article>
+            <article class="testimonial-card reveal">
+              <div class="testimonial-avatar">JM</div>
+              <h3>William Q.</h3>
+              <p class="testimonial-role">Desenvolvedor Front-end</p>
+              <p>“Em plena sexta-feira a noite e me vejo em live na mentoria do Daniel brandão... Minha presença no LinkedIn mudou completamente. Passei a ser percebido como alguém com direção.”</p>
+            </article>
+            <article class="testimonial-card reveal">
+              <div class="testimonial-avatar">CR</div>
+              <h3>Carla R.</h3>
+              <p class="testimonial-role">Product Designer</p>
+              <p>“O plano foi essencial para eu encontrar o próximo passo com confiança e estratégia.”</p>
+            </article>
+          </div>
+          <div class="testimonial-cta reveal">
+            <a class="button button-primary" href="https://app.superdados.dev.br/diagnostico/dUifmRpFEEhisHElbft1b21jNS83" target="_blank" rel="noopener" data-diagnostic-modal>Quero meu Diagnóstico Gratuito</a>
+          </div>
         </div>
-    </section>
+      </section>
 
-    <footer>
-        <div class="container">
-            <div class="footer-socials">
-                <a href="https://www.linkedin.com/in/danielbrandao" target="_blank" rel="noreferrer noopener"
-                    aria-label="LinkedIn">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <path
-                            d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 8.7h5v15.3H0V8.7zm7.5 0h4.7v2.1h.1c.7-1.3 2.4-2.7 4.9-2.7 5.3 0 6.2 3.5 6.2 8.1V24h-5V15.9c0-1.9 0-4.3-2.6-4.3-2.6 0-3 2-3 4.2V24h-5V8.7z" />
-                    </svg>
-                </a>
-                <a href="https://www.instagram.com/profdanielbrandao" target="_blank" rel="noreferrer noopener"
-                    aria-label="Instagram">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <path
-                            d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.5.6.3 1.1.6 1.6 1.1.5.5.8 1 1.1 1.6.3.4.5 1.1.5 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.5 2.3-.3.6-.6 1.1-1.1 1.6-.5.5-1 0-1.6 1.1-.4.3-1.1.5-2.3.5-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.5-.6-.3-1.1-.6-1.6-1.1-.5-.5-.8-1-1.1-1.6-.3-.4-.5-1.1-.5-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.5-2.3.3-.6.6-1.1 1.1-1.6.5-.5 1-.8 1.6-1.1.4-.3 1.1-.5 2.3-.5C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1 .1-1.6.2-2 .4-.5.2-.9.5-1.3.9-.4.4-.7.8-.9 1.3-.2.4-.3 1-.4 2-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1 .2 1.6.4 2 .2.5.5.9.9 1.3.4.4.8.7 1.3.9.4.2 1 .3 2 .4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1-.1 1.6-.2 2-.4.5-.2.9-.5 1.3-.9.4-.4.7-.8.9-1.3.2-.4.3-1 .4-2 .1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1-.2-1.6-.4-2-.2-.5-.5-.9-.9-1.3-.4-.4-.8-.7-1.3-.9-.4-.2-1-.3-2-.4-1.2-.1-1.6-.1-4.7-.1zM12 6.4c2.7 0 4.7 2 4.7 4.7S14.7 15.8 12 15.8 7.3 13.8 7.3 11.1 9.3 6.4 12 6.4zm0 1.8c-1.6 0-2.9 1.3-2.9 2.9S10.4 14 12 14s2.9-1.3 2.9-2.9S13.6 8.2 12 8.2zm4.9-2.5c0 .6-.5 1.1-1.1 1.1-.6 0-1.1-.5-1.1-1.1s.5-1.1 1.1-1.1c.6 0 1.1.5 1.1 1.1z" />
-                    </svg>
-                </a>
-                <a href="https://github.com/danielbrandao" target="_blank" rel="noreferrer noopener"
-                    aria-label="GitHub">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <path
-                            d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.78 8.21 11.36.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.1-.75.08-.74.08-.74 1.22.09 1.86 1.25 1.86 1.25 1.08 1.86 2.84 1.32 3.53 1.01.11-.79.42-1.32.76-1.62-2.67-.3-5.47-1.33-5.47-5.92 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23.96-.27 1.98-.4 3-.4 1.02 0 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.65.24 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.6-2.8 5.61-5.47 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.88-.01 3.27 0 .32.22.7.82.58C20.56 21.78 24 17.3 24 12c0-6.63-5.37-12-12-12z" />
-                    </svg>
-                </a>
-            </div>
-            <p>Daniel Brandão &copy; 2026. Todos os direitos reservados. Powered by SuperDados | superdados.dev.br</p>
+      <section class="section section-alt" id="sobre">
+        <div class="container about-grid">
+          <div class="about-photo reveal">
+            <img src="img/dan perfil3-1.png" alt="Foto de Daniel Brandão" />
+          </div>
+          <div class="about-copy reveal">
+            <p class="eyebrow">Sobre Daniel Brandão</p>
+            <h2>Mais de 20 anos em tecnologia, unindo base acadêmica e vivência real de mercado.</h2>
+            <p>Com passagem por projetos e treinamentos para grandes empresas como <b>Ford, Porto Seguro, SulAmérica, Ambev, Wiser, Energisa e outras referências do mercado</b>, traduz o que o mercado realmente exige em um acompanhamento direto, aplicável e sem enrolação.</p>
+
+            <ul class="check-list">
+              <li>+20 anos de experiência prática em tecnologia e liderança</li>
+              <li>PProfessor universitário e Coordenador de Pós-graduação</li>
+              <li>Especialista em Desenvolvimento Web, Dados e Inteligência Artificial</li>
+              <li>Mais de 3.000 alunos direcionados para o mercado tech</li>
+              <li>Mais de 40 profissionais acelerados através de mentoria individual e em grupo</li>
+
+            </ul>
+          </div>
         </div>
+      </section>
+
+      <section class="section cta-section">
+        <div class="container">
+          <div class="cta-panel reveal">
+            <p class="eyebrow">Diagnóstico gratuito</p>
+            <h2>Pronto para acelerar sua carreira?</h2>
+            <p>Realize um diagnóstico inicial <b>sem custo</b> e entenda exatamente o próximo passo para evoluir na carreira com clareza.</p>
+            <a class="button button-primary2" href="https://app.superdados.dev.br/diagnostico/dUifmRpFEEhisHElbft1b21jNS83" target="_blank" rel="noopener" data-diagnostic-modal>Quero meu Diagnóstico Gratuito</a>
+            <a class="button button-primary" href="https://wa.me/5511999999999?text=Quero%20meu%20Diagn%C3%B3stico%20Gratuito" target="_blank" rel="noopener">Quero tirar dúvidas com Daniel primeiro</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="diagnostic-modal" id="diagnostic-modal" aria-labelledby="diagnostic-modal-title">
+      <div class="diagnostic-modal-header">
+        <h2 id="diagnostic-modal-title">Diagnóstico gratuito</h2>
+        <button class="diagnostic-modal-close" type="button" aria-label="Fechar janela do diagnóstico" data-diagnostic-modal-close>×</button>
+      </div>
+      <iframe
+        title="Formulário de diagnóstico gratuito"
+        src="https://app.superdados.dev.br/diagnostico/dUifmRpFEEhisHElbft1b21jNS83"
+        loading="eager"
+      ></iframe>
+      <p class="diagnostic-modal-fallback">
+        Se o formulário não carregar, <a href="https://app.superdados.dev.br/diagnostico/dUifmRpFEEhisHElbft1b21jNS83" target="_blank" rel="noopener">abra-o em uma nova aba</a>.
+      </p>
+    </dialog>
+
+    <footer class="footer">
+      <div class="container footer-shell">
+        <a class="brand footer-brand" href="#top"><img src="img/logo dev + transparente.png" alt="" /><span>MENTORIA DEV+</span></a>
+        <div class="footer-links">
+          <a href="https://www.instagram.com/profdanielbrandao" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Daniel Brandão">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" />
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2" />
+              <circle cx="18" cy="6" r="1.25" />
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/profdanielbrandao" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Daniel Brandão">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5.04 8.04a2.04 2.04 0 1 0 0-4.08 2.04 2.04 0 0 0 0 4.08ZM3.3 9.56h3.48v11.2H3.3zm5.64 0h3.33v1.53h.05c.46-.87 1.6-1.78 3.3-1.78 3.53 0 4.18 2.32 4.18 5.34v6.11h-3.48v-5.42c0-1.29-.02-2.95-1.8-2.95-1.8 0-2.08 1.4-2.08 2.85v5.52H8.94z" />
+            </svg>
+          </a>
+          <a href="https://github.com/danielbrandao" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Daniel Brandão">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.42-1.305.763-1.605-2.665-.3-5.467-1.334-5.467-5.931 0-1.31.468-2.381 1.236-3.221-.124-.303-.536-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.655 1.652.243 2.873.12 3.176.77.84 1.235 1.911 1.235 3.221 0 4.61-2.807 5.628-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+            </svg>
+          </a>
+        </div>
+        <p>2026-2027 © Mentoria DEV+. Todos os direitos reservados.</p>
+      </div>
     </footer>
 
-</body>
+    <a class="floating-whatsapp" href="https://wa.me/5511999999999?text=Quero%20entender%20sobre%20o%20Diagn%C3%B3stico%20Gratuito" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+      </svg>
+    </a>
 
+    <script src="js/script.js"></script>
+  </body>
 </html>
