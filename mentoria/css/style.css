@@ -55,6 +55,10 @@ a {
   padding: 6.5rem 0;
 }
 
+#depoimentos {
+  padding: 7rem 0 1rem;
+}
+
 .section::before {
   content: "";
   position: absolute;
@@ -487,18 +491,32 @@ a {
     grid-template-columns: 1fr;
   }
 
-  .nav-links,
+  .nav-shell {
+    flex-wrap: wrap;
+    border-radius: 24px;
+    padding: 0.45rem 1rem;
+  }
+
+  .nav-links {
+    display: flex;
+    flex: 0 0 100%;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    order: 1;
+    padding: 0.2rem 0.1rem;
+  }
+
+  .nav-links a {
+    white-space: nowrap;
+    font-size: 0.88rem;
+  }
+
   .nav-shell .nav-cta {
     display: none;
   }
 
   .navbar {
     padding: 0.5rem 0;
-  }
-
-  .nav-shell {
-    border-radius: 24px;
-    padding: 0.45rem 1rem;
   }
 
   .brand img {
@@ -534,6 +552,11 @@ a {
 
   .section {
     padding: 4.8rem 0;
+  }
+
+  #depoimentos {
+    padding: 4.8rem 0;
+    scroll-margin-top: 6rem;
   }
 
   .hero {

@@ -16,9 +16,9 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/components.css" />
-    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="../mentoria/css/style.css" />
+    <link rel="stylesheet" href="../mentoria/css/components.css" />
+    <link rel="stylesheet" href="../mentoria/css/animations.css" />
   </head>
   <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -29,8 +29,8 @@
         <div class="nav-links">
           <a href="#como-funciona">Como funciona</a>
           <a href="#metodo">Método</a>
-          <a href="#resultados">Resultados</a>
           <a href="#entregas">Entregas</a>
+          <a href="#depoimentos">Resultados</a>
           <a href="#sobre">Sobre</a>
         </div>
         <a class="button button-ghost nav-cta" href="https://wa.me/5511999999999?text=Oi%20Daniel,%20vim%20do%20site%20e%20quero%20falar%20sobre%20o%20Diagn%C3%B3stico%20de%20Carreira%20Gratuito" target="_blank" rel="noopener">Falar com Daniel</a>
@@ -218,39 +218,6 @@
         </div>
       </section>
 
-      <section class="section" id="resultados">
-        <div class="container">
-          <div class="section-heading reveal">
-            <p class="eyebrow">Antes x Depois</p>
-            <h2>Da incerteza para um plano de evolução com direção.</h2>
-          </div>
-          <div class="comparison reveal">
-            <div class="comparison-column before">
-              <h3>Antes</h3>
-              <ul>
-                <li>Sem direção</li>
-                <li>Cursos aleatórios</li>
-                <li>Currículo fraco</li>
-                <li>LinkedIn parado</li>
-                <li>Sem experiência</li>
-                <li>Insegurança</li>
-              </ul>
-            </div>
-            <div class="comparison-column after">
-              <h3>Depois</h3>
-              <ul>
-                <li>Roadmap claro</li>
-                <li>Plano estruturado</li>
-                <li>Currículo estratégico</li>
-                <li>LinkedIn otimizado</li>
-                <li>Projetos relevantes</li>
-                <li>Confiança para entrevistas</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section class="section section-alt" id="entregas">
         <div class="container">
           <div class="section-heading reveal">
@@ -316,25 +283,39 @@
             <p class="eyebrow">Resultados</p>
             <h2>Profissionais que passaram por uma reorientação real.</h2>
           </div>
-          <div class="testimonial-grid">
-            <article class="testimonial-card reveal">
-              <div class="testimonial-avatar">AL</div>
-              <h3>Adriana B.</h3>
-              <p class="testimonial-role">Dev Flutter | Dev Full Stack</p>
-              <p>“Tem sido maravilhoso participar de sua mentoria, cada reunião tem um ensinamento valioso.”</p>
-            </article>
-            <article class="testimonial-card reveal">
-              <div class="testimonial-avatar">JM</div>
-              <h3>William Q.</h3>
-              <p class="testimonial-role">Desenvolvedor Front-end</p>
-              <p>“Em plena sexta-feira a noite e me vejo em live na mentoria do Daniel brandão... Minha presença no LinkedIn mudou completamente. Passei a ser percebido como alguém com direção.”</p>
-            </article>
-            <article class="testimonial-card reveal">
-              <div class="testimonial-avatar">CR</div>
-              <h3>Carla R.</h3>
-              <p class="testimonial-role">Product Designer</p>
-              <p>“O plano foi essencial para eu encontrar o próximo passo com confiança e estratégia.”</p>
-            </article>
+          <div class="testimonial-carousel">
+            <div class="testimonial-controls">
+              <button class="testimonial-control" type="button" aria-label="Depoimento anterior" aria-controls="testimonial-viewport" data-testimonial-prev disabled>←</button>
+              <button class="testimonial-control" type="button" aria-label="Próximo depoimento" aria-controls="testimonial-viewport" data-testimonial-next>→</button>
+            </div>
+            <div class="testimonial-viewport" id="testimonial-viewport" data-testimonial-viewport role="region" aria-label="Depoimentos de mentorados" aria-roledescription="carrossel" tabindex="0">
+              <div class="testimonial-grid">
+                <article class="testimonial-card reveal" role="group" aria-roledescription="slide" aria-label="Depoimento 1 de 4">
+                  <div class="testimonial-avatar">CR</div>
+                  <h3>Hyvalker Allan</h3>
+                  <p class="testimonial-role">Dev Back-end</p>
+                  <p>“Tenho que te agradecer muito. Entrei na mentoria justamente para conseguir ainda esse ano um estágio na área e seguindo o material, seus conselhos e direcionamento tive a oportunidade de escolher entre dois ainda (um deles sendo a VIVO).”</p>
+                </article>
+                <article class="testimonial-card reveal" role="group" aria-roledescription="slide" aria-label="Depoimento 2 de 4">
+                  <div class="testimonial-avatar">CR</div>
+                  <h3>Igor Silva</h3>
+                  <p class="testimonial-role">Estágio Dev Full Stack</p>
+                  <p>“Fui aprovado para minha primeira vaga como desenvolvedor Full Stack e agradeço ao Daniel por toda ajuda durante essa jornada. Ele me ajudou em cada etapa, desde o curriculo e Linkedin até a preparação para entrevista com o recrutador, desafio técnico e entrevista técnica. ”</p>
+                </article>
+                <article class="testimonial-card reveal" role="group" aria-roledescription="slide" aria-label="Depoimento 3 de 4">
+                  <div class="testimonial-avatar">AL</div>
+                  <h3>Adriana B.</h3>
+                  <p class="testimonial-role">Dev Flutter | Dev Full Stack</p>
+                  <p>“Tem sido maravilhoso participar de sua mentoria, cada reunião tem um ensinamento valioso. ❤️🚀”</p>
+                </article>
+                <article class="testimonial-card reveal" role="group" aria-roledescription="slide" aria-label="Depoimento 4 de 4">
+                  <div class="testimonial-avatar">JM</div>
+                  <h3>William Q.</h3>
+                  <p class="testimonial-role">Desenvolvedor Front-end</p>
+                  <p>“Em plena sexta-feira a noite e me vejo em live na mentoria do Daniel brandão... Minha presença no LinkedIn mudou completamente. Passei a ser percebido como alguém com direção.”</p>
+                </article>
+              </div>
+            </div>
           </div>
           <div class="testimonial-cta reveal">
             <a class="button button-primary" href="https://app.superdados.dev.br/diagnostico/dUifmRpFEEhisHElbft1b21jNS83" target="_blank" rel="noopener" data-diagnostic-modal>Quero meu Diagnóstico Gratuito</a>
